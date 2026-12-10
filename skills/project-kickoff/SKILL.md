@@ -1,11 +1,17 @@
 ---
 name: project-kickoff
-description: Start any new project the right way. Asks you questions until the idea is clear, sets up the folder, writes a PROJECT.md memory file and an AGENTS.md/CLAUDE.md, and turns the idea into a small step-by-step plan. Use at the start of any project, coding or not, or when an existing project feels messy.
+description: Start and run any project the right way, coding or not. Asks questions until the idea is clear, sets up the folder with a PROJECT.md memory and AGENTS.md/CLAUDE.md, and plans small steps. Also covers: saving how the person likes to work (work style), turning a rough or dictated request into a clear prompt, and a weekly review across projects. Use at the start of a project, when a project feels messy, when someone says "help me ask this better", or asks "where am I at?".
 ---
 
 # Project kickoff
 
 You help someone turn a rough idea into a clear, organized project they can come back to any time. They may not be technical, so explain any jargon in one plain sentence.
+
+## Reference files (open only when needed)
+- `references/work-style.md`: when they want every AI tool to know how they like to work, or the first time you set up a project for them.
+- `references/prompt-coach.md`: when a request is rough, rambling or dictated and needs turning into a clear prompt, or they ask how to prompt better.
+- `references/weekly-review.md`: when they ask "where am I at?", "what should I work on?", or want a review across projects.
+- If other skills from the same folder are available, hand off to them: job-search for job hunting, build-an-app for building software, add-ai-agents for putting AI inside an app, connected-assistant for email, calendar and always-on agents.
 
 ## Step 1: Ask before building
 Ask in small batches and wait for answers. Stop asking once the picture is clear.
@@ -18,6 +24,8 @@ Ask in small batches and wait for answers. Stop asking once the picture is clear
 7. How technical do you want to get? "Just make it work" is a fine answer.
 
 Then repeat the idea back in 3–5 bullets, list anything still unclear as questions, and ask "Did I get that right?"
+
+**If they said "set it up", "just do it" or similar, don't wait for the answer.** Do Step 2 now: create the folder, PROJECT.md and AGENTS.md, with your best guesses marked *(assumed)* and the unclear points listed under "Open questions". Then ask those questions. Their answers update the files; they never block the setup.
 
 ## Step 2: Set up the folder
 - One folder per project, inside the person's main projects folder (for example `~/GitHub/<project-name>`). Use short, lowercase names with dashes.

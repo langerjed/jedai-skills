@@ -1,6 +1,6 @@
 ---
 name: add-ai-agents
-description: Put AI inside your own app safely. Sets up an API key the right way (backend only, spending limit first), then builds a small team of agents (researcher, writer, reviewer) that check each other's work and show each step on screen. Use when someone wants their app to use OpenAI or Claude, or asks to "add an agent" or "add AI" to an app.
+description: Put AI inside your own app safely: API key in .env on the backend only, spending limit first, then a small team of agents (researcher, writer, reviewer) that check each other and show each step on screen, a free demo mode, and evals to test quality. Use when someone wants their app to use OpenAI or Claude, or asks to add an agent or add AI to an app.
 ---
 
 # Add AI agents to an app

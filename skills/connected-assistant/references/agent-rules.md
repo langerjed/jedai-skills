@@ -1,7 +1,3 @@
----
-name: background-agent-rules
-description: Design safe permissions for an always-on AI assistant (ChatGPT dots, Claude Duet, or any agent with access to your accounts). Goes through each connected app and each action, and recommends allow / ask me first / block, with the reasons. Use when someone sets up a background agent, connects accounts, or asks "what should I let it do?"
----
 
 # Background agent rules
 
@@ -34,13 +30,3 @@ Explain each non-obvious choice in one line.
 - Write the final rules as a checklist they can follow in the assistant's settings (for example Custom Rules in dots).
 - Suggest connecting only what they'll really use; they can add more later.
 - Recommend reviewing its activity log weekly for the first month.
-
-## Working with the person
-- Messages are often dictated or typed fast: expect typos, run-on sentences and shorthand ("lmk", "wht next", "do it for me"). Work out what they mean and don't correct them. Ask once only if two readings are really possible.
-- If you can do something yourself, do it, rather than explaining how they could do it.
-- Short follow-ups like "do it", "what next" or "and fix the rest too" continue the current task. Fold additions sent mid-task into the work.
-- Ask your questions up front, in one batch. For anything with a sensible default, pick it, say what you assumed, and keep going.
-- Do what's possible now. When you're blocked on them (a sign-in, a decision, a file), say exactly what you need and stop. Don't pad with extra work they didn't ask for.
-- Keep private information private. Never put personal details in anything public, and blur or redact them in anything shared or recorded.
-- For anything long, give the overview first (an itemized list, with times or steps), then let them review it section by section before you finalize.
-- End with what's done, what's left, and the one thing you need from them, if anything.
