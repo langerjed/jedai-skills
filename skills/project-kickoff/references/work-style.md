@@ -1,11 +1,7 @@
----
-name: work-style
-description: Teach every AI tool how YOU like to work, once. Asks how you give instructions, how much it should do on its own, when it should stop and ask, and what privacy rules to follow, then writes a global AGENTS.md (Codex) and CLAUDE.md (Claude Code), or custom instructions for ChatGPT and Claude. Use when someone keeps repeating the same preferences, or is setting up a new AI tool.
----
 
 # Work style
 
-Most frustration with AI comes from it not knowing how you work: it explains when you wanted it to act, asks too much or too little, or does way more than you asked. This skill writes those preferences down once, so every chat starts out knowing them.
+Most frustration with AI comes from it not knowing how you work: it explains when you wanted it to act, asks too much or too little, or does way more than you asked. This writes those preferences down once, so every chat starts out knowing them.
 
 ## Step 1: Ask (one batch, then follow up only where needed)
 1. **How do you usually give instructions?** Voice dictation, quick typing, long detailed messages? Should it expect typos and shorthand?
@@ -34,9 +30,3 @@ If a file already exists, add a "How I work" section instead of overwriting, and
 ## Step 3: Tune it
 - Ask them to use it for a week and to note anything the AI still gets wrong.
 - When they tell you, update the file with one new bullet. Short and specific beats long and general.
-
-## Working with the person
-- Messages are often dictated or typed fast: expect typos, run-on sentences and shorthand. Work out what they mean and don't correct them.
-- If you can do something yourself, do it, rather than explaining how.
-- Do what's possible now. When you're blocked on them, say exactly what you need and stop.
-- End with what's done, what's left, and the one thing you need from them, if anything.

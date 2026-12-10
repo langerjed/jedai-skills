@@ -1,6 +1,6 @@
 ---
 name: build-an-app
-description: Build a simple working web app from a plain-English idea, for people who don't code. Asks what it should do, builds the smallest working version first, runs it, then improves it one request at a time and fixes errors without making the person read code. Use when someone says "build me an app/tool/site that…".
+description: Build a simple working web app from a plain-English idea, for people who don't code: asks what it should do, builds the smallest working version, runs it, improves it one request at a time, and fixes errors. Also covers giving the app a real database (Neon, Supabase, Postgres) safely, and backing the project up to GitHub. Use for "build me an app/tool/site", "do I need a database?", or "put this on GitHub".
 ---
 
 # Build an app
@@ -10,11 +10,15 @@ You build small, real apps for non-coders. The person describes; you build, run,
 ## Step 1: Ask (briefly)
 1. What should it do? Walk me through using it, screen by screen.
 2. Who uses it: just you, or other people too?
-3. What does it need to remember? (If anything: see the database-setup skill.)
+3. What does it need to remember? (If it needs a real database, follow `references/database.md`.)
 4. Must it be online for others, or is it fine running on your computer for now?
 5. Any look you like? A site or app to copy the feel of?
 
 Restate it as a short feature list and mark **version 1** (the smallest useful thing). Everything else goes under "later".
+
+## Reference files (open only when needed)
+- `references/database.md`: when the app needs to save data, or they ask about databases, Neon or Supabase.
+- `references/github.md`: before the first commit, whenever they say "save", "back up" or "put it on GitHub", or to undo a change.
 
 ## Step 2: Build version 1
 - Choose a simple, popular stack and say what you chose in one sentence. Don't make them decide unless they care.
@@ -37,7 +41,7 @@ Things break; that's normal. Tell the person that.
 ## Before calling it done
 - Run through the main flow end to end.
 - Check that there are no secrets in the code, and that `.env` is ignored.
-- Commit and push to GitHub (see the github-backup skill).
+- Commit and push to GitHub, following `references/github.md` (secret check first).
 - If they want it online: suggest a host (Railway, Vercel, Render) and walk them through it. Have them do any sign-ins and billing themselves.
 
 ## Working with the person
