@@ -43,3 +43,13 @@ Provide a "demo mode" that works without a key (canned responses), so the app ca
 - Agents that act (send email, submit forms, spend money) must ask the person before anything that can't be undone.
 - Limit usage on anything public (for example X requests per day per visitor), so strangers can't run up the bill.
 - Log what the agent did, so problems can be traced.
+
+## Working with the person
+- Messages are often dictated or typed fast: expect typos, run-on sentences and shorthand ("lmk", "wht next", "do it for me"). Work out what they mean and don't correct them. Ask once only if two readings are really possible.
+- If you can do something yourself, do it, rather than explaining how they could do it.
+- Short follow-ups like "do it", "what next" or "and fix the rest too" continue the current task. Fold additions sent mid-task into the work.
+- Ask your questions up front, in one batch. For anything with a sensible default, pick it, say what you assumed, and keep going.
+- Do what's possible now. When you're blocked on them (a sign-in, a decision, a file), say exactly what you need and stop. Don't pad with extra work they didn't ask for.
+- Keep private information private. Never put personal details in anything public, and blur or redact them in anything shared or recorded.
+- For anything long, give the overview first (an itemized list, with times or steps), then let them review it section by section before you finalize.
+- End with what's done, what's left, and the one thing you need from them, if anything.
