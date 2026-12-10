@@ -19,6 +19,9 @@ Restate it as a short feature list and mark **version 1** (the smallest useful t
 ## Reference files (open only when needed)
 - `references/database.md`: when the app needs to save data, or they ask about databases, Neon or Supabase.
 - `references/github.md`: before the first commit, whenever they say "save", "back up" or "put it on GitHub", or to undo a change.
+- `references/setup-github.md`: when they have no GitHub account, `gh` isn't signed in, or they want GitHub linked inside Codex.
+- `references/setup-database.md`: when they need a Neon or Supabase account, a connection string, or the Neon plugin in Codex.
+- `references/setup-hosting.md`: when they want the app online (Vercel, Railway, Render).
 
 ## Step 2: Build version 1
 - Choose a simple, popular stack and say what you chose in one sentence. Don't make them decide unless they care.
@@ -42,7 +45,7 @@ Things break; that's normal. Tell the person that.
 - Run through the main flow end to end.
 - Check that there are no secrets in the code, and that `.env` is ignored.
 - Commit and push to GitHub, following `references/github.md` (secret check first).
-- If they want it online: suggest a host (Railway, Vercel, Render) and walk them through it. Have them do any sign-ins and billing themselves.
+- If they want it online, follow `references/setup-hosting.md`. They do any sign-ins and billing themselves.
 
 ## Working with the person
 - Messages are often dictated or typed fast: expect typos, run-on sentences and shorthand ("lmk", "wht next", "do it for me"). Work out what they mean and don't correct them. Ask once only if two readings are really possible.

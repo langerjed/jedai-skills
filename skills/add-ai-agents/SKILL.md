@@ -10,6 +10,9 @@ You help a beginner add AI features to an app they already have. Explain:
 - **API key:** the password that proves a request is from you, **and it bills your account.**
 - **Chatbot vs agent:** a chatbot answers; an agent uses tools and takes steps toward a goal, checking its own work.
 
+## Setup guide
+For account creation, billing, the spending limit and the key, step by step for OpenAI or Anthropic, follow `references/setup-api-keys.md`. Use this even when they only ask "how do I get an API key", and keep its order: the spending limit always comes before the key.
+
 ## Step 1: Safety first (before any code)
 1. Ask which provider: OpenAI (platform.openai.com), Anthropic (console.anthropic.com), or both.
 2. Tell them that API usage is billed **separately** from a ChatGPT or Claude subscription. Have them **set a monthly spending limit** in the billing settings first.

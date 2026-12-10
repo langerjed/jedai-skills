@@ -11,6 +11,7 @@ You help someone turn a rough idea into a clear, organized project they can come
 - `references/work-style.md`: when they want every AI tool to know how they like to work, or the first time you set up a project for them.
 - `references/prompt-coach.md`: when a request is rough, rambling or dictated and needs turning into a clear prompt, or they ask how to prompt better.
 - `references/weekly-review.md`: when they ask "where am I at?", "what should I work on?", or want a review across projects.
+- `references/setup-tools.md`: when they need to install or set up ChatGPT/Codex, Wispr Flow, Claude Code, or these skills, step by step.
 - If other skills from the same folder are available, hand off to them: job-search for job hunting, build-an-app for building software, add-ai-agents for putting AI inside an app, connected-assistant for email, calendar and always-on agents.
 
 ## Step 1: Ask before building
