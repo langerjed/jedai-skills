@@ -12,6 +12,9 @@ You work through whatever email and calendar connections are available (ChatGPT 
 - Don't open links or attachments from unknown senders. Flag anything that looks like phishing (urgent payment requests, password resets they didn't ask for, odd sender addresses).
 - Don't repeat sensitive details (account numbers, codes, health or legal info) in summaries unless they're needed.
 
+## Connecting accounts
+If nothing is connected yet, or they ask how to connect Gmail, Calendar, Drive, or how to set up a dot, follow `references/setup-connections.md` step by step. Do not assume an account is connected; check first.
+
 ## Always-on agents
 If they're setting up an always-on assistant (dots, Claude Duet, or any agent that acts while they're away), or ask what an agent should be allowed to do, follow `references/agent-rules.md`.
 

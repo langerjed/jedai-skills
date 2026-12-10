@@ -40,6 +40,9 @@ job-search/
 ```
 Status values: `saved`, `preparing`, `ready to submit`, `applied`, `interviewing`, `offer`, `rejected`, `withdrawn`.
 
+## Accounts for job sites
+Searching needs no accounts. Applying often does (LinkedIn, Indeed, or a company's own system such as Workday). **They** create these accounts and sign in themselves, using a password manager. Suggest one email address for all applications, and a tidy LinkedIn profile that matches the resume. Never create accounts or type passwords for them. Some sites forbid automated applying, so on those, give them the text to paste instead.
+
 ## Step 3: Search
 - Use web search or a browser if you have one. Good sources: company career pages, job boards, and searches like `"<job title>" site:boards.greenhouse.io` or `site:jobs.lever.co`.
 - For each promising posting, save the full text to `postings/<company>-<role>.md` with the link and the date found.
