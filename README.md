@@ -4,7 +4,7 @@ Free, general-purpose **AI skills** anyone can use: plain-text instruction files
 
 They were made as companions to the JedAI YouTube video "My Complete AI Setup", but you don't need to watch it to use them.
 
-These are **skills**: plain-text instruction files that teach an AI assistant how to do a job well. Each one asks you questions first, then works step by step, with safety rules built in (it never sends, submits, or spends without your OK, and never asks you to paste passwords or keys into chat).
+These are **skills**: plain-text instruction files that teach an AI assistant how to do a job well. Each one asks you questions first, understands typos and quick voice-dictated messages, does the work instead of just explaining it, and has safety rules built in (it never sends, submits, or spends without your OK, and never asks you to paste passwords or keys into chat).
 
 They work with ChatGPT, Codex, Claude, and Claude Code.
 
@@ -12,6 +12,7 @@ They work with ChatGPT, Codex, Claude, and Claude Code.
 
 | Skill | What it does | Video chapter |
 |---|---|---|
+| [work-style](skills/work-style/SKILL.md) | Teaches every AI tool how *you* like to work, once: do vs explain, when to ask, privacy rules, and how you like updates | 7 · Habits |
 | [project-kickoff](skills/project-kickoff/SKILL.md) | Turns a rough idea into an organized project folder with a PROJECT.md memory and a small plan | 6 · One folder per project, 7 · Habits |
 | [prompt-coach](skills/prompt-coach/SKILL.md) | Turns a rambling voice prompt into a clear one by asking what you forgot | 4 · Wispr Flow, 7 · Habits |
 | [inbox-assistant](skills/inbox-assistant/SKILL.md) | Sorts your email, drafts replies in your voice, proposes meeting times, and never sends on its own | 3 · Connect your tools |
