@@ -6,6 +6,14 @@ Each one asks you questions first, understands typos and quick voice-dictated me
 
 They go with the JedAI YouTube videos, but you don't need to watch one to use them.
 
+| | |
+|---|---|
+| **Who it's for** | Anyone using AI to get something done. No coding needed |
+| **What you need** | An AI app you already use: ChatGPT, Codex, Claude or Claude Code, on Mac or Windows |
+| **Price** | Free. You only pay for the AI app you use |
+| **What it is not** | An app. These are text files your AI reads, so there's nothing to run |
+| **Time to set up** | A couple of minutes: [install steps](#install-one-folder-every-project) |
+
 ## The skills
 
 | Skill | What it does |
@@ -23,7 +31,7 @@ Each skill keeps its extra detail in a `references/` folder, which the AI only o
 ## Install: one folder, every project
 
 1. Download **[jedai-skills.zip](https://github.com/langerjed/jedai-skills/releases/latest/download/jedai-skills.zip)**.
-2. Unzip it **inside your project folder**.
+2. Unzip it **inside your project folder**. No project yet? Make a new empty folder and use that.
 3. Open the project in Codex or Claude Code and say: *"Read JEDAI-SKILLS.md and finish the setup."* It adds one short rule to `AGENTS.md`, so the AI checks for a skill before it answers.
 
 **Codex** reads the skills from `.agents/skills/`, and **Claude Code** reads them from `.claude/skills/`. (Folders starting with a dot are hidden in Finder; press Cmd+Shift+. to see them.)
