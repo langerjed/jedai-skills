@@ -8,6 +8,9 @@
 
 Do this only when they want other people to use the app. The code should already be on GitHub (see `setup-github.md`).
 
+## Before it goes online
+It needs a login first. Without one, anyone with the link sees the same data and uses any AI inside it on the owner's bill.
+
 ## Pick one
 - **Vercel:** best for Next.js and front-end sites. Free hobby tier.
 - **Railway:** simplest for a backend plus database together. Usage-based pricing.
@@ -20,5 +23,6 @@ Do this only when they want other people to use the app. The code should already
 4. Deploy. Open the URL it gives them and test the main flow.
 5. Every push to GitHub now redeploys automatically.
 6. Optional: a custom domain in the host's Domains settings.
+7. Never show the variables page in a recording or a screenshot. To take the app down, delete the project at the host, then replace its keys and database password too. Deleting the app doesn't turn those off.
 
 Check the free-tier limits on the host's pricing page before they rely on it, and set a usage alert if it offers one.

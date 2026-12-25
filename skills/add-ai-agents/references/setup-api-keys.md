@@ -11,7 +11,7 @@ API usage is billed **separately** from a ChatGPT or Claude subscription, per us
 ## OpenAI
 1. Go to platform.openai.com and sign in (the same login as ChatGPT works, but billing is separate).
 2. **Billing:** Settings → Billing → add a payment method and a small amount of credit. **They** enter card details.
-3. **Spending limit:** Settings → Organization → **Limits** → under Spend, "Edit spend limit" → enter a monthly amount (for example $10) → turn on the **hard limit** so requests stop at the cap. You can also set a limit on one project: Project settings → Limits.
+3. **Spending limit:** Settings → Organization → **Limits** → under Spend, "Edit spend limit" → enter a monthly amount (for example $10) → turn on the **hard limit** so requests stop at the cap. If the page says the limit is "not enforced", it's only a warning: change it to enforced. You can also set a limit on one project: Project settings → Limits.
 4. **Project:** create a project for this app (project picker at the top → Create project), so its usage and limits are separate.
 5. **Key:** API keys (in the dashboard or project settings) → Create new secret key → name it after the app → choose that project → copy it once (it won't be shown again).
 6. Paste it into `.env` as `OPENAI_API_KEY=...`. **Not in chat.** Check `.gitignore` includes `.env`.

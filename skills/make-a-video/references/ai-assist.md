@@ -38,4 +38,6 @@ If ffmpeg is installed (Mac: `brew install ffmpeg`; Windows: `winget install ffm
 - Add a voice-over track: `ffmpeg -i demo.mp4 -i voice.m4a -map 0:v -map 1:a -c:v copy -c:a aac -shortest final.mp4`
 - Captions: write `captions.srt` from the script with timings, and give it to them to upload alongside the video (YouTube and LinkedIn accept `.srt`).
 
+For a long video, build it in short pieces and join them, so one fix means re-making one piece and not the whole thing. When only the picture changes, copy the sound over untouched.
+
 Keep all source clips; edit copies. Show them the final file and let them watch it before anything is shared.

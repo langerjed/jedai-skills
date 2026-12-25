@@ -3,6 +3,7 @@
 # Codex reads .agents/skills/, Claude Code reads .claude/skills/.
 set -e
 cd "$(dirname "$0")"
+find skills -name .DS_Store -delete
 rm -rf dist build && mkdir -p dist build/.agents build/.claude
 cp -R skills build/.agents/skills
 cp -R skills build/.claude/skills

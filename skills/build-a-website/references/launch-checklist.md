@@ -13,7 +13,9 @@
 - [ ] Images are compressed and sized (WebP or JPG under ~300 KB each); pages load fast on a phone.
 - [ ] Each page has a unique title and a one-sentence description (the text Google shows).
 - [ ] A favicon, and a share image (`og:image`) so links look good when shared.
-- [ ] `sitemap.xml` and `robots.txt` exist.
+- [ ] The parts that need the final web address (sitemap, canonical links, share image) are filled in once it's known. Until then, list them in PROJECT.md.
+- [ ] `sitemap.xml` and `robots.txt` exist, and each page's canonical link points to itself, not to the home page.
+- [ ] A friendly "page not found" page with a way back.
 - [ ] Alt text on images, readable contrast, the site works with the keyboard only.
 - [ ] No secrets, personal addresses they didn't want shown, or test text left in.
 - [ ] A short privacy page if it has a form or analytics.

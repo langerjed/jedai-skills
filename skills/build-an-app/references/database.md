@@ -22,6 +22,11 @@ If the data is just for them and small, a file (CSV or JSON) might be enough. Re
 3. Then turn it into the technical version yourself (a SQL table, or a JSON Schema if useful). They should never have to write this part.
 4. Use `null` for "empty on purpose". Never guess a value that isn't known.
 
+## What good tables look like
+- One table for each kind of thing (workouts, journal entries). Never five different things in one table.
+- Every row has its own unique ID, and rows that belong to a person have that person's ID.
+- One detail per column. If a column holds a big blob of JSON with several things in it, split it. Chat history needs a conversation ID, a user message and an assistant answer.
+
 ## Step 4: Create and connect safely
 - Suggest a free option: Neon or Supabase (both are Postgres).
 - Have **them** create the project and copy the connection string.
@@ -31,5 +36,5 @@ If the data is just for them and small, a file (CSV or JSON) might be enough. Re
 
 ## Step 5: Create tables and load starter data
 - Create the table from the schema, add a few real starter rows, and read them back to prove it works.
-- Show them where to see the data in their provider's dashboard.
+- Show them where to see the data in their provider's dashboard, and **have them look through every table**. Checking that the data is right is the one job that can't be handed to AI.
 - Note the setup in PROJECT.md (provider, table names, where the schema lives). Don't record the password.
